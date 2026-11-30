@@ -15,6 +15,7 @@
 - chore(deps): update plugin com.diffplug.spotless to v8.12.0
 - chore(deps): update gradle to v9.9.3
 - fix(deps): update dependency dnsjava:dnsjava to v3.7.1
+- fix(deps): update dependency org.springdoc:springdoc-openapi-starter-webmvc-ui to v2.10.1
 
 ## [2.0.0] - 2026-09-06
 ### Added
