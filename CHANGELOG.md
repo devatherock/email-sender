@@ -17,6 +17,7 @@
 - fix(deps): update dependency dnsjava:dnsjava to v3.7.1
 - fix(deps): update dependency org.springdoc:springdoc-openapi-starter-webmvc-ui to v2.10.1
 - chore(deps): update alpine docker tag to v3.25.0
+- fix(deps): update dependency org.xerial:sqlite-jdbc to v3.54.1.0
 
 ## [2.0.0] - 2026-09-06
 ### Added
