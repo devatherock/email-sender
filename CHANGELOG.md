@@ -20,6 +20,7 @@
 - fix(deps): update dependency org.xerial:sqlite-jdbc to v3.54.1.0
 - fix(deps): update dependency org.yaml:snakeyaml to v2.7
 - chore(deps): update cimg/openjdk docker tag to v25
+- chore(deps): update gradle to v9.9.4
 
 ## [2.0.0] - 2026-09-06
 ### Added
