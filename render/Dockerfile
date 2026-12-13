@@ -1,1 +1,1 @@
-FROM devatherock/email-sender:1.0.0
+FROM devatherock/email-sender:2.0.0
