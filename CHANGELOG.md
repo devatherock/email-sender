@@ -2,28 +2,17 @@
 
 ## [Unreleased]
 ### Changed
-- chore(deps): update cimg/openjdk docker tag to v21.0.12
-- chore(deps): update plugin org.springframework.boot to v3.5.16
-- fix(deps): update dependency dnsjava:dnsjava to v3.6.5
-- fix(deps): update dependency org.apache.groovy:groovy-json to v4.0.33
-- chore(deps): update alpine docker tag to v3.24.2
 - fix(deps): update dependency org.projectlombok:lombok to v1.18.48
-- chore(deps): update alpine docker tag to v3.24.4
-- chore(deps): update cimg/openjdk docker tag to v21.0.13
-- chore(deps): update gradle to v9.9.1
-- chore(deps): update gradle to v9.9.2
 - chore(deps): update plugin com.diffplug.spotless to v8.12.0
-- chore(deps): update gradle to v9.9.3
 - fix(deps): update dependency dnsjava:dnsjava to v3.7.1
-- fix(deps): update dependency org.springdoc:springdoc-openapi-starter-webmvc-ui to v2.10.1
 - chore(deps): update alpine docker tag to v3.25.0
-- fix(deps): update dependency org.xerial:sqlite-jdbc to v3.54.1.0
 - fix(deps): update dependency org.yaml:snakeyaml to v2.7
 - chore(deps): update cimg/openjdk docker tag to v25
 - chore(deps): update gradle to v9.9.4
 - fix(deps): update dependency org.xerial:sqlite-jdbc to v3.55.0.0
 - chore(deps): update devatherock/email-sender docker tag to v2
 - fix(deps): update dependency org.springdoc:springdoc-openapi-starter-webmvc-ui to v3
+- Upgraded spring boot to `4.0.10`
 
 ## [2.0.0] - 2026-09-06
 ### Added
