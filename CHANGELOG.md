@@ -22,6 +22,7 @@
 - chore(deps): update cimg/openjdk docker tag to v25
 - chore(deps): update gradle to v9.9.4
 - fix(deps): update dependency org.xerial:sqlite-jdbc to v3.55.0.0
+- chore(deps): update devatherock/email-sender docker tag to v2
 
 ## [2.0.0] - 2026-09-06
 ### Added
