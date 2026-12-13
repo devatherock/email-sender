@@ -13,6 +13,7 @@
 - chore(deps): update devatherock/email-sender docker tag to v2
 - fix(deps): update dependency org.springdoc:springdoc-openapi-starter-webmvc-ui to v3
 - Upgraded spring boot to `4.0.10`
+- chore(deps): update devatherock/graalvm docker tag to v25
 
 ## [2.0.0] - 2026-09-06
 ### Added
