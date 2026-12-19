@@ -1,4 +1,4 @@
-FROM devatherock/graalvm:25-ol8 as graalvm
+FROM devatherock/graalvm:25-ol8 AS graalvm
 
 COPY . /home/app
 WORKDIR /home/app
