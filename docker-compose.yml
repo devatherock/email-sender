@@ -11,7 +11,7 @@ services:
       EMAILSENDER_SMTP_PORT: 2500
 
   health:
-    image: alpine:3.25.0
+    image: alpine:3.25.1
     network_mode: "host"
     depends_on:
       - email-sender
