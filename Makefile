@@ -25,5 +25,5 @@ embedded-integration-test:
 	docker-compose -f docker-compose-embedded.yml down
 docker-build:
 	docker build --progress=plain \
-	  --build-arg GRADLE_ARGS='-Dnative.threads=2 -Dnative.xmx=3072m -Dnative.arch=native -Dnative.mode=dev' \
+	  --build-arg GRADLE_ARGS='-Dnative.threads=2 -Dnative.xmx=4096m -Dnative.arch=native -Dnative.mode=dev' \
 	  -t devatherock/email-sender:$(docker_tag) -f docker/Dockerfile .
