@@ -17,6 +17,7 @@
 - test: Fixed integration test failures due to spring boot 4 upgrade
 - chore(deps): update alpine docker tag to v3.25.1
 - fix(deps): update dependency org.springdoc:springdoc-openapi-starter-webmvc-ui to v3.3.0
+- chore(deps): update plugin org.graalvm.buildtools.native to v1
 
 ## [2.0.0] - 2026-09-06
 ### Added
