@@ -18,6 +18,7 @@
 - chore(deps): update alpine docker tag to v3.25.1
 - fix(deps): update dependency org.springdoc:springdoc-openapi-starter-webmvc-ui to v3.3.0
 - chore(deps): update plugin org.graalvm.buildtools.native to v1
+- fix(deps): update dependency org.simplejavamail:simple-java-mail to v9
 
 ## [2.0.0] - 2026-09-06
 ### Added
