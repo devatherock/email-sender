@@ -16,6 +16,7 @@
 - chore(deps): update devatherock/graalvm docker tag to v25
 - test: Fixed integration test failures due to spring boot 4 upgrade
 - chore(deps): update alpine docker tag to v3.25.1
+- fix(deps): update dependency org.springdoc:springdoc-openapi-starter-webmvc-ui to v3.3.0
 
 ## [2.0.0] - 2026-09-06
 ### Added
