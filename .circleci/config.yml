@@ -131,7 +131,7 @@ jobs:
           TAG=${CIRCLE_SHA1:0:8}-<< parameters.tag_suffix >>
           echo $DOCKER_PASSWORD | docker login -u $DOCKER_USERNAME --password-stdin
           docker build --progress=plain \
-            --build-arg GRADLE_ARGS='-Dnative.threads=2 -Dnative.xmx=3072m' \
+            --build-arg GRADLE_ARGS='-Dnative.threads=2 -Dnative.xmx=4096m' \
             -t devatherock/<< pipeline.parameters.repo_name >>:$TAG \
             -t devatherock/<< pipeline.parameters.repo_name >>:<< parameters.tag_suffix >> \
             -f docker/Dockerfile .
